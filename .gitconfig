@@ -1,0 +1,16 @@
+# Beginner-friendly git configuration.
+# Installed as ~/.gitconfig by setup.sh.
+
+[user]
+    name = Beatriz C.
+
+[init]
+    defaultBranch = main
+
+[core]
+    editor = vi
+    excludesFile = ~/.gitignore
+
+[alias]
+    st = status -sb
+    co = checkout

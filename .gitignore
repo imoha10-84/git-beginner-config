@@ -1,0 +1,28 @@
+# Global git ignore. Installed as ~/.gitignore.
+
+# Editor and OS noise
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.local
+*.local
+
+# Language caches
+__pycache__/
+*.py[cod]
+node_modules/
+target/
+dist/
+build/
+
+# Scratch files
+*.log
+tmp/
+scratch/
