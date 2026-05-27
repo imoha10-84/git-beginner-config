@@ -1,0 +1,12 @@
+{
+  "description": "Aliases declared in .gitconfig; check.sh verifies each one resolves.",
+  "aliases": {
+    "st": "status -sb",
+    "co": "checkout",
+    "br": "branch -vv",
+    "lg": "log --oneline --graph --decorate -20",
+    "unstage": "restore --staged",
+    "last": "log -1 --stat",
+    "amend": "commit --amend --no-edit"
+  }
+}
