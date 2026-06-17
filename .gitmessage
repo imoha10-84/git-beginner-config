@@ -1,0 +1,9 @@
+# Subject: imperative mood, 60 characters or fewer
+# Then a blank line, then the body wrapped at 72 columns.
+#
+# Say why the change is needed; the diff already says what changed.
+#
+# Keep one logical change per commit so a revert stays cheap.
+#
+# Trailer lines go last, for example:
+# Refs: #12
