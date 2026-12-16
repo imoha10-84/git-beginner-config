@@ -32,6 +32,8 @@ expect() {
 }
 
 expect pull.rebase true
+expect pull.ff only
+expect rebase.autoStash true
 expect color.ui auto
 expect init.defaultBranch main
 expect fetch.prune true
